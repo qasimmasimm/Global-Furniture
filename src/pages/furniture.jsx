@@ -20,7 +20,6 @@ export default function Furniture() {
 
   return (
     <div className="min-vh-100 py-2 py-md-3">
-      {/* HEADING */}
       <section className="furniture-intro text-center py-4 py-md-5 px-3">
         <h1 className="furniture-heading mt-2 mb-3">
           Designed for Living,
@@ -28,12 +27,10 @@ export default function Furniture() {
           Crafted for Comfort.
         </h1>
         <p className="text-muted mx-auto furniture-subtitle">
-          Discover thoughtfully crafted furniture and timeless designs that bring
-          elegance, comfort, and character to every corner of your home.
+          Discover thoughtfully crafted furniture and timeless designs that
+          bring elegance, comfort, and character to every corner of your home.
         </p>
       </section>
-
-      {/* CATEGORIES */}
       <section className="py-3 py-md-4">
         <Container fluid className="px-3 px-md-5">
           <Row className="g-3 g-md-4 justify-content-center">
@@ -68,8 +65,6 @@ export default function Furniture() {
           </Row>
         </Container>
       </section>
-
-      {/* PRODUCTS */}
       <section className="mx-md-4 my-4 p-3 p-md-4 rounded-2">
         <div className="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
           <h3 className="furniture-section-heading mb-0">
@@ -86,14 +81,20 @@ export default function Furniture() {
           )}
         </div>
         <Row className="g-3 g-md-4">
-          {filteredProducts.map((product, index) => (
-            <ProductCard
-              key={product.id}
-              product={product}
-              fetchPriority={index < 4 ? "high" : "low"}
-              loading={index < 4 ? "eager" : "lazy"}
-            />
-          ))}
+          {filteredProducts.length > 0 ? (
+            filteredProducts.map((product, index) => (
+              <ProductCard
+                key={product.id}
+                product={product}
+                fetchPriority={index < 4 ? "high" : "low"}
+                loading={index < 4 ? "eager" : "lazy"}
+              />
+            ))
+          ) : (
+            <div className="no-products">
+    <h4>New Products Coming Soon!</h4>
+    <p>We're working on adding more beautiful furniture to our collection. Stay tuned!</p>            </div>
+          )}
         </Row>
       </section>
     </div>

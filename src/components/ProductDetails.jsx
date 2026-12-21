@@ -20,7 +20,10 @@ export default function ProductDetails() {
         <p className="text-muted mb-4">
           The product you are looking for does not exist.
         </p>
-        <Link to="/furniture" className="home-btn rounded-pill text-decoration-none">
+        <Link
+          to="/furniture"
+          className="home-btn rounded-pill text-decoration-none"
+        >
           Back to Furniture
         </Link>
       </Container>
@@ -45,14 +48,13 @@ export default function ProductDetails() {
   const detailsLines = [
     "Hello Global Furniture, I want to order this product:",
     `Product Name: ${product.name}`,
-    `Price: PKR ${originalPrice.toLocaleString("en-PK")}`,
-    ...(hasDiscount ? [`Discount: ${product.discount}% OFF`] : []),
-    `Net Total Price: PKR ${product.price.toLocaleString("en-PK")}`,
-    ...(imageUrl ? [`Product Image: ${imageUrl}`] : []),
+    `Product ID: ${product.id}`,
+    `Price: PKR ${product.price.toLocaleString("en-PK")}`,
+    `Product Image: ${imageUrl}`,
   ];
 
   const whatsappLink = `https://wa.me/923160486117?text=${encodeURIComponent(
-    detailsLines.join("\n")
+    detailsLines.join("\n"),
   )}`;
 
   return (
@@ -72,7 +74,7 @@ export default function ProductDetails() {
           </div>
 
           <div className="product-thumbnails">
-            {images.slice(0, 3).map((image, index) => (
+            {images.slice(0, 6).map((image, index) => (
               <button
                 type="button"
                 key={index}
@@ -115,7 +117,7 @@ export default function ProductDetails() {
               rel="noopener noreferrer"
               className="whatsapp-order-btn"
             >
-              Order on WhatsApp
+              Inquire on WhatsApp
             </a>
 
             <div className="product-description">

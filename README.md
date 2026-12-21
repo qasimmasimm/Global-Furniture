@@ -33,7 +33,6 @@ Accent	Pale blue	#B8D3D6
 | --------------- | ------------ | --------- |
 | Primary dark    | Forest Green | `#26331F` |
 | Primary button  | Olive Green  | `#596342` |
-| Background      | Warm Cream   | `#F5F0E6` |
 | Card background | Soft White   | `#FBFAF6` |
 | Main text       | Charcoal     | `#1D211C` |
 | Secondary text  | Muted Taupe  | `#6F7065` |

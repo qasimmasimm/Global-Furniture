@@ -10,11 +10,11 @@ const About = lazy(() => import("./pages/About"));
 const Contact = lazy(() => import("./pages/Contact"));
 const ProductDetails = lazy(() => import("./components/ProductDetails"));
 
-const Login = lazy(() => import("./pages/auth/login"));
-const Signup = lazy(() => import("./pages/auth/signup"));
+// const Login = lazy(() => import("./pages/auth/login"));
+// const Signup = lazy(() => import("./pages/auth/signup"));
 
-const AdminLayout = lazy(() => import("./layout/adminlayout"));
-const Dashboard = lazy(() => import("./admin/dashboard"));
+// const AdminLayout = lazy(() => import("./layout/adminlayout"));
+// const Dashboard = lazy(() => import("./admin/dashboard"));
 
 function EmptyPage() {
   return <div className="min-vh-100" />;
@@ -50,7 +50,7 @@ function App() {
           <Route path="terms-conditions" element={<EmptyPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
-        <Route path="login" element={<Login />} />
+        {/* <Route path="login" element={<Login />} />
         <Route path="register" element={<Signup />} />
 
         <Route
@@ -66,7 +66,7 @@ function App() {
           }
         >
           <Route index element={<Dashboard />} />
-        </Route>
+        </Route> */}
       </Routes>
     </Suspense>
   );

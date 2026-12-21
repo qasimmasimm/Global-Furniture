@@ -8,96 +8,83 @@ body {
 ::-webkit-scrollbar {
   width: 0;
 }
-
-/* ==================== SHARED MUTUAL UTILITIES ==================== */
 .main-content {
   min-height: 100vh;
 }
-
 .font-serif {
   font-family: "Playfair Display", serif;
 }
-
 .brand-text {
   color: #123847;
 }
-
 .muted-copy {
   color: #6c757d;
 }
-
 .section-copy {
   font-size: 1rem;
   line-height: 1.6;
 }
-
 .split-section-img {
   object-fit: cover;
   min-height: 350px;
 }
-
 .cta-banner-img {
   height: 440px;
   object-fit: cover;
 }
-
 .banner-overlay-dark {
-  background: linear-gradient(90deg, rgba(30, 42, 40, 0.65), rgba(30, 42, 40, 0.05));
+  background: linear-gradient(
+    90deg,
+    rgba(30, 42, 40, 0.65),
+    rgba(30, 42, 40, 0.05)
+  );
 }
-
 .banner-overlay-teal {
-  background: linear-gradient(90deg, rgba(18, 56, 71, 0.85), rgba(18, 56, 71, 0.15));
+  background: linear-gradient(
+    90deg,
+    rgba(18, 56, 71, 0.85),
+    rgba(18, 56, 71, 0.15)
+  );
 }
-
 .btn-arrow-icon {
   width: 17px;
   margin-left: 10px;
 }
-
 .btn-arrow-icon-sm {
   width: 15px;
   margin-left: 7px;
 }
-
-/* ==================== COMPACT NAVBAR ==================== */
 .site-header {
   z-index: 1000;
 }
-
 .topbar {
   background-color: #123847;
   font-size: 0.72rem;
   letter-spacing: 0.4px;
   padding-block: 3px;
 }
-
 .site-navbar {
   padding-block: 24px;
 }
-
 .navbar-brand-link {
   padding-block: 0;
   display: inline-flex;
   align-items: center;
 }
-
 .navbar-logo {
   height: 28px;
   width: auto;
   display: block;
 }
-
 .links {
   font-size: 0.78rem;
   color: #526c75;
   letter-spacing: 0.3px;
 }
-
 .custom-nav-link {
   position: relative;
   padding-block: 4px;
 }
-
 .custom-nav-link.active::after {
   content: "";
   position: absolute;
@@ -108,20 +95,16 @@ body {
   background-color: #123847;
   transition: width 0.3s ease;
 }
-
 .nav-cta-btn {
   background-color: #123847;
   font-size: 0.78rem;
   padding: 6px 16px;
   transition: background-color 0.2s ease;
 }
-
 .nav-cta-btn:hover {
   background-color: #1d5264;
   color: #ffffff;
 }
-
-/* ==================== HERO & HOME SECTIONS ==================== */
 .hero {
   position: relative;
   height: calc(100vh - 68px);
@@ -129,7 +112,6 @@ body {
   max-height: 820px;
   overflow: hidden;
 }
-
 .Herobanner,
 .bottombanner {
   position: absolute;
@@ -138,7 +120,6 @@ body {
   height: 100%;
   object-fit: cover;
 }
-
 .info {
   position: absolute;
   top: 50%;
@@ -146,13 +127,11 @@ body {
   transform: translateY(-50%);
   z-index: 2;
 }
-
 .bottom {
   position: relative;
   height: 85vh;
   overflow: hidden;
 }
-
 .bottom::after {
   content: "";
   position: absolute;
@@ -161,7 +140,6 @@ body {
   z-index: 1;
   pointer-events: none;
 }
-
 .bottomtext {
   color: #ffffff;
   position: absolute;
@@ -172,7 +150,6 @@ body {
   width: 85%;
   max-width: 800px;
 }
-
 .home-btn {
   font-size: 0.8rem;
   background-color: #123847;
@@ -186,19 +163,16 @@ body {
     transform 0.1s ease,
     background-color 0.15s ease;
 }
-
 .home-btn:hover {
   transform: translateY(-2px);
   background-color: #1d5264;
   color: #ffffff;
 }
-
 .home-btn:active,
 .bottom-btn:active,
 .servicescard:active {
   transform: scale(0.96);
 }
-
 .bottom-btn {
   font-size: 0.8rem;
   padding: 12px 25px;
@@ -212,21 +186,17 @@ body {
     transform 0.1s ease,
     background-color 0.15s ease;
 }
-
 .bottom-btn:hover {
   transform: translateY(-2px);
   background-color: #ffffff;
   color: #2f4156;
 }
-
 .section1-row {
   background-color: #ffffff;
 }
-
 .section1-title {
   color: #2f4156;
 }
-
 .sec1-btn {
   font-size: 0.8rem;
   background-color: whitesmoke;
@@ -240,20 +210,17 @@ body {
     transform 0.1s ease,
     background-color 0.15s ease;
 }
-
 .sec1-btn:hover {
   transform: translateY(-2px);
   background-color: #2f4156;
   color: #ffffff;
 }
-
 .premium-label {
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 3px;
   color: #ffffff;
 }
-
 .premium-title {
   font-family: "DM Sans", sans-serif;
   color: #123847;
@@ -261,117 +228,91 @@ body {
   line-height: 1.05;
   letter-spacing: -1.5px;
 }
-
 .bottomtext .premium-title {
   color: #ffffff;
 }
-
 .premium-subtitle {
   font-size: 20px;
   font-weight: 400;
   line-height: 1.6;
   color: #ffffff;
 }
-
-/* ==================== SERVICES PAGE ==================== */
 .servicescard {
   transition:
     transform 0.1s ease,
     background-color 0.1s ease;
 }
-
 .servicescard:hover {
   transform: translateY(-2px);
 }
-
 .service-icon-box {
   width: 52px;
   height: 52px;
 }
-
 .service-icon {
   width: 25px;
   height: 25px;
   color: #123847;
 }
-
-/* ==================== ABOUT PAGE ==================== */
 .about-feature-img {
   height: 480px;
   object-fit: cover;
 }
-
 .about-feature-img-sm {
   height: 420px;
   object-fit: cover;
 }
-
 .about-info-icon {
   width: 24px;
   color: #123847;
   flex-shrink: 0;
 }
-
 .about-map-box {
   height: 350px;
 }
-
 .about-map-frame {
   border: 0;
 }
-
-/* ==================== CONTACT PAGE ==================== */
 .contact-wrapper {
   max-width: 900px;
 }
-
 .contact-heading {
   font-size: clamp(2rem, 4vw, 2.7rem);
   color: #123847;
 }
-
 .contact-subheading {
   font-size: 1.4rem;
   color: #123847;
 }
-
 .contact-subtitle {
   max-width: 600px;
   color: #6c757d;
 }
-
 .contact-eyebrow {
   color: #51909f;
   letter-spacing: 1.5px;
 }
-
 .contact-note {
   max-width: 550px;
   color: #6c757d;
 }
-
-/* ==================== FURNITURE & PRODUCT CARDS ==================== */
 .furniture-card {
   min-height: 350px;
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease;
 }
-
 .furniture-card:hover {
   transform: translateY(-3px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
 }
-
 .product-card-img {
   height: 280px;
   object-fit: cover;
 }
-
 .furniture-intro {
   font-family: "DM Sans", sans-serif;
 }
-
 .furniture-heading {
   font-family: "Playfair Display", serif;
   font-size: clamp(34px, 5vw, 58px);
@@ -379,25 +320,21 @@ body {
   line-height: 1.2;
   color: #292929;
 }
-
 .furniture-subtitle {
   max-width: 570px;
   font-size: 15px;
   line-height: 1.9;
 }
-
 .furniture-section-heading {
   font-family: "Playfair Display", serif;
   font-size: 28px;
   font-weight: 500;
 }
-
 .category-link {
   cursor: pointer;
   transition: transform 0.3s ease;
   font-family: "Raleway", sans-serif;
 }
-
 .category-img {
   width: 210px;
   height: 210px;
@@ -405,27 +342,21 @@ body {
   border: 3px solid transparent;
   transition: all 0.3s ease;
 }
-
 .category-link h5 {
   font-family: "Raleway", sans-serif;
   font-size: 17px;
   color: #292929;
 }
-
 .category-link:hover .category-img,
 .active-category .category-img {
   border-color: #b88b5a;
 }
-
 .active-category h5 {
   color: #b88b5a;
 }
-
-/* ==================== PRODUCT DETAILS PAGE ==================== */
 .product-details-page {
   min-height: 70vh;
 }
-
 .product-main-image {
   width: 100%;
   height: 430px;
@@ -433,19 +364,16 @@ body {
   background: #f5f3ef;
   border-radius: 8px;
 }
-
 .product-main-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-
 .product-thumbnails {
   display: flex;
   gap: 14px;
   margin-top: 15px;
 }
-
 .thumbnail {
   width: 105px;
   height: 90px;
@@ -456,28 +384,23 @@ body {
   background: #f5f3ef;
   cursor: pointer;
 }
-
 .thumbnail.active {
   border-color: #174c48;
 }
-
 .thumbnail img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-
 .product-info {
   padding: 5px 10px;
 }
-
 .product-detail-name {
   font-size: 32px;
   font-weight: 600;
   margin-bottom: 15px;
   color: #222;
 }
-
 .product-detail-price {
   display: flex;
   align-items: center;
@@ -486,19 +409,16 @@ body {
   font-weight: 600;
   margin-bottom: 8px;
 }
-
 .product-detail-price del {
   color: #888;
   font-size: 17px;
   font-weight: 400;
 }
-
 .product-discount {
   color: #b64a36;
   font-weight: 600;
   margin-bottom: 22px;
 }
-
 .whatsapp-order-btn {
   display: inline-block;
   width: 100%;
@@ -513,74 +433,60 @@ body {
   font-weight: 600;
   transition: background 0.25s ease;
 }
-
 .whatsapp-order-btn:hover {
   background: #103a37;
   color: #ffffff;
 }
-
 .product-description {
   margin-top: 8px;
 }
-
 .product-description h4 {
   font-size: 21px;
   font-weight: 600;
   margin-bottom: 12px;
 }
-
 .product-description p {
   color: #666;
   font-size: 15px;
   line-height: 1.8;
 }
-
 .product-not-found {
   min-height: 50vh;
 }
-
-/* ==================== FOOTER ==================== */
 .footer {
   background: #f7f6f2;
   color: #123847;
   font-family: "DM Sans", sans-serif;
 }
-
 .footer a {
   color: #526c75;
   text-decoration: none;
   font-size: 14px;
 }
-
 .footer a:hover {
   color: #123847;
 }
-
 .eyebrow {
   color: #42606b;
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 2.5px;
 }
-
 .footer-heading,
 .footer-logo {
   font-family: "Playfair Display", serif;
 }
-
 .footer-heading {
   font-size: clamp(32px, 3vw, 48px);
   line-height: 1.05;
   letter-spacing: -1.5px;
 }
-
 .footer-text {
   max-width: 320px;
   color: #526c75;
   font-size: 14px;
   line-height: 1.8;
 }
-
 .join-btn {
   display: inline-flex;
   align-items: center;
@@ -593,157 +499,122 @@ body {
   font-size: 12px;
   font-weight: 600;
 }
-
 .join-btn svg {
   width: 16px;
   height: 16px;
 }
-
 .footer-logo {
   color: #123847 !important;
   font-size: 24px !important;
   font-weight: 600;
 }
-
 .footer-divider {
   color: #b5bdbe;
 }
-
 .footer-tagline {
   color: #718187;
   font-size: 11px;
 }
-
 .social-icon {
   width: 17px;
   height: 17px;
 }
-
-/* ==================== RESPONSIVE: BIG SCREENS (>= 992px) ==================== */
 @media (min-width: 992px) {
   .hero {
     height: calc(100vh - 68px);
     min-height: 520px;
     max-height: 820px;
   }
-
   .info {
     left: 20%;
     right: auto;
   }
 }
-
-/* ==================== RESPONSIVE: TABLET (<= 991px) ==================== */
 @media (max-width: 991px) {
   .hero {
     height: 60vh;
     min-height: 400px;
   }
-
   .info {
     left: 6%;
     right: 6%;
   }
-
   .bottom {
     height: 60vh;
   }
-
   .category-img {
     width: 160px;
     height: 160px;
   }
-
   .furniture-section-heading {
     font-size: 24px;
   }
-
   .custom-nav-link.active::after {
     bottom: 0;
   }
-
   .footer .border-start {
     border-left: 0 !important;
   }
 }
-
-/* ==================== RESPONSIVE: MOBILE (<= 767px) ==================== */
 @media (max-width: 767px) {
   .navbar-logo {
     height: 24px;
   }
-
   .hero {
     height: 48vh;
     min-height: 320px;
   }
-
   .info {
     left: 5%;
     right: 5%;
   }
-
   .bottom {
     height: 45vh;
   }
-
   .bottomtext h1 {
     font-size: 1.5rem;
     margin-bottom: 1rem !important;
   }
-
   .bottomtext .bottom-btn {
     padding: 8px 20px;
     font-size: 0.75rem;
   }
-
   .premium-title {
     font-size: 2rem;
   }
-
   .premium-subtitle {
     font-size: 1rem;
   }
-
   .furniture-intro {
     padding-top: 28px !important;
     padding-bottom: 24px !important;
   }
-
   .furniture-subtitle {
     font-size: 13px;
   }
-
   .category-img {
     width: 135px;
     height: 135px;
   }
-
   .category-link h5 {
     font-size: 14px;
   }
-
   .product-card-img {
     height: 240px;
   }
-
   .about-feature-img,
   .about-feature-img-sm {
     height: 320px;
   }
-
   .cta-banner-img {
     height: 360px;
   }
-
   .product-main-image {
     height: 330px;
   }
-
   .product-detail-name {
     font-size: 26px;
   }
-
   .product-info {
     padding: 15px 0 0;
   }

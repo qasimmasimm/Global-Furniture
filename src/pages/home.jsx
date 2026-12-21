@@ -9,14 +9,14 @@ export default function Home() {
   return (
     <>
       <div className="hero">
-        <img
-          src="/images/hero2.png"
-          alt="Hero banner"
-          fetchPriority="high"
-          loading="eager"
-          decoding="sync"
-          className="Herobanner"
-        />
+<img
+  src="/images/hero2.png"
+  alt="Hero banner"
+  fetchPriority="high"
+  loading="eager"
+  decoding="sync"
+  className="Herobanner"
+/>
         <div className="info text-dark container-fluid px-4 px-md-5">
           <div className="row justify-content-center justify-content-md-start">
             <div className="col-12 col-md-6 text-center text-md-start hero-text-container">

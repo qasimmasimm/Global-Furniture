@@ -39,82 +39,35 @@ export default function ProductDetails() {
   const selectedImage =
     selection.id === id && selection.image ? selection.image : images[0] || "";
 
+  // const primaryImage = images[0] || "";
+  const origin = typeof window !== "undefined" ? window.location.origin : "";
+  // const imageUrl = primaryImage ? `${origin}${primaryImage}` : "";
+  const originalPrice = product.oldPrice || product.price;
   const hasDiscount = product.discount > 0;
+  
+  const primaryImage = images[0] || "";
 
-  // Product image URL
-  const imageUrl = selectedImage
-    ? new URL(selectedImage, window.location.origin).href
-    : "";
+const imageUrl = primaryImage
+  ? new URL(primaryImage, window.location.origin).href
+  : "Image not available";
 
-  // WhatsApp order details
-  const detailsLines = [
-    "Hello Global Furniture, I want to order this product:",
-    "",
-    `Product Name: ${product.name}`,
-    `Product ID: ${product.id}`,
-    `Price: PKR ${product.price.toLocaleString("en-PK")}`,
-  ];
+const detailsLines = [
+  "Hello Global Furniture, I want to order this product:",
+  "",
+  `Product Name: ${product.name}`,
+  `Product ID: ${product.id}`,
+  `Price: PKR ${product.price.toLocaleString("en-PK")}`,
+  "",
+  `Click here to view product image: ${imageUrl}`,
+];
 
   const whatsappLink = `https://wa.me/923295810323?text=${encodeURIComponent(
     detailsLines.join("\n"),
   )}`;
 
-  // Share actual product image through the device share sheet
-  const handleWhatsAppOrder = async () => {
-    if (!imageUrl) {
-      window.open(whatsappLink, "_blank", "noopener,noreferrer");
-      return;
-    }
-
-    try {
-      const response = await fetch(imageUrl);
-
-      if (!response.ok) {
-        throw new Error("Unable to fetch product image");
-      }
-
-      const blob = await response.blob();
-
-      const mimeType = blob.type || "image/jpeg";
-
-      if (!mimeType.startsWith("image/")) {
-        throw new Error("Invalid image format");
-      }
-
-      const extension = mimeType.split("/")[1].split("+")[0] || "jpg";
-
-      const imageFile = new File(
-        [blob],
-        `${product.name.replace(/[^a-z0-9]/gi, "-")}.${extension}`,
-        { type: mimeType },
-      );
-
-      if (
-        navigator.canShare &&
-        navigator.canShare({ files: [imageFile] }) &&
-        navigator.share
-      ) {
-        await navigator.share({
-          files: [imageFile],
-          title: product.name,
-          text: detailsLines.join("\n"),
-        });
-      } else {
-        window.open(whatsappLink, "_blank", "noopener,noreferrer");
-      }
-    } catch (error) {
-      if (error.name !== "AbortError") {
-        console.error("Image sharing failed:", error);
-
-        window.open(whatsappLink, "_blank", "noopener,noreferrer");
-      }
-    }
-  };
-
   return (
     <Container className="product-details-page py-4 py-md-5">
       <Row className="g-4">
-        {/* Product Images */}
         <Col lg={7} md={6}>
           <div className="product-main-image">
             {selectedImage && (
@@ -150,7 +103,6 @@ export default function ProductDetails() {
           </div>
         </Col>
 
-        {/* Product Information */}
         <Col lg={5} md={6}>
           <div className="product-info">
             <h1 className="product-detail-name">{product.name}</h1>
@@ -167,16 +119,15 @@ export default function ProductDetails() {
               <p className="product-discount">{product.discount}% OFF</p>
             )}
 
-            {/* WhatsApp Order Button */}
-            <button
-              type="button"
-              onClick={handleWhatsAppOrder}
+            <a
+              href={whatsappLink}
+              target="_blank"
+              rel="noopener noreferrer"
               className="whatsapp-order-btn"
             >
               Inquire on WhatsApp
-            </button>
+            </a>
 
-            {/* Product Description */}
             <div className="product-description">
               <h4>Description</h4>
 

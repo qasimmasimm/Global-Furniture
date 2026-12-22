@@ -49,7 +49,7 @@ export default function ProductDetails() {
     `Product Page: ${window.location.href}`,
   ];
 
-  const whatsappLink = `https://wa.me/923295810323?text=${encodeURIComponent(
+  const whatsappLink = `https://wa.me/923160486117?text=${encodeURIComponent(
     detailsLines.join("\n"),
   )}`;
 
@@ -68,7 +68,6 @@ export default function ProductDetails() {
               />
             )}
           </div>
-
           <div className="product-thumbnails">
             {images.slice(0, 6).map((image, index) => (
               <button
@@ -89,24 +88,18 @@ export default function ProductDetails() {
             ))}
           </div>
         </Col>
-
-        {/* Product Information */}
         <Col lg={5} md={6}>
           <div className="product-info">
             <h1 className="product-detail-name">{product.name}</h1>
-
             <div className="product-detail-price">
               <span>PKR {product.price.toLocaleString("en-PK")}</span>
-
               {product.oldPrice && (
                 <del>PKR {product.oldPrice.toLocaleString("en-PK")}</del>
               )}
             </div>
-
             {hasDiscount && (
               <p className="product-discount">{product.discount}% OFF</p>
             )}
-
             <a
               href={whatsappLink}
               target="_blank"
@@ -115,11 +108,8 @@ export default function ProductDetails() {
             >
               Inquire on WhatsApp
             </a>
-
-            {/* Product Description */}
             <div className="product-description">
               <h4>Description</h4>
-
               {typeof product.description === "string" ? (
                 <p>{product.description}</p>
               ) : (
@@ -127,7 +117,6 @@ export default function ProductDetails() {
                   <p className="description-intro">
                     {product.description.intro}
                   </p>
-
                   <div className="description-section">
                     <h5>Key Features</h5>
                     <ul>
@@ -136,7 +125,6 @@ export default function ProductDetails() {
                       ))}
                     </ul>
                   </div>
-
                   <div className="description-section">
                     <h5>Material & Specifications</h5>
                     <ul className="specification-list">
@@ -149,8 +137,7 @@ export default function ProductDetails() {
                       )}
                     </ul>
                   </div>
-
-                  <div className="description-section">
+                  {/* <div className="description-section">
                     <h5>Available Bed Sizes</h5>
                     <ul className="size-list">
                       {product.description.sizes.map(
@@ -161,7 +148,7 @@ export default function ProductDetails() {
                         ),
                       )}
                     </ul>
-                  </div>
+                  </div> */}
 
                   <div className="description-section">
                     <h5>Available Packages</h5>

@@ -11,8 +11,6 @@ const products = [
       highlights: [
         "Elegant vertical fluted-panel headboard.",
         "Beautifully divided upholstered headboard sections.",
-        "Premium cream upholstered finish.",
-        "Stylish gold-accented legs.",
         "Matching ribbed bedside tables available.",
         "Customizable fabric, color, and dimensions.",
       ],
@@ -22,20 +20,8 @@ const products = [
         ["Fabric Options", "Bouclé, Velvet, Takchar and Leather"],
         ["Design", "Customized fluted-panel luxury design"],
       ],
-      sizes: [
-        ["King Size", "76 × 78 inches"],
-        ["Standard Size", "72 × 78 inches"],
-        ["Queen Size", "60 × 72 inches"],
-        ["Single Size", "42 × 72 inches"],
-      ],
-      packages: [
-        "Bed only.",
-        "Bed with 2 side tables.",
-        "Bed with 2 side tables and dressing table with mirror.",
-        "Bed with 2 side tables, dressing table with mirror, and beauty box.",
-        "Complete bedroom set with side tables, dressing table with mirror, and room chairs.",
-      ],
-      note: "All furniture pieces can be customized according to your preferred fabric, color, dimensions, and bedroom requirements.",
+      packages: ["Bed.", "Side Tables.", "Dressing Table With Mirror."],
+      note: "All furniture pieces can be customized according to your preferred fabric, color,and bedroom requirements.",
     },
   },
   {
@@ -51,12 +37,10 @@ const products = [
     ],
     description: {
       intro:
-        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, elegant gold-accented legs, and a refined cream finish, this bed brings a classic luxury-suite aesthetic to your space.",
+        "Add timeless sophistication to your bedroom with our Customized dotted panel bed. This bed brings a classic luxury-suite aesthetic to your space.",
       highlights: [
-        "Elegant vertical fluted-panel headboard.",
-        "Beautifully divided upholstered headboard sections.",
-        "Premium cream upholstered finish.",
-        "Stylish gold-accented legs.",
+        "Elegant dotted panel bed headboard.",
+        "Beautifully divided dotted headboard sections.",
         "Matching ribbed bedside tables available.",
         "Customizable fabric, color, and dimensions.",
       ],
@@ -66,20 +50,8 @@ const products = [
         ["Fabric Options", "Bouclé, Velvet, Takchar and Leather"],
         ["Design", "Customized fluted-panel luxury design"],
       ],
-      sizes: [
-        ["King Size", "76 × 78 inches"],
-        ["Standard Size", "72 × 78 inches"],
-        ["Queen Size", "60 × 72 inches"],
-        ["Single Size", "42 × 72 inches"],
-      ],
-      packages: [
-        "Bed only.",
-        "Bed with 2 side tables.",
-        "Bed with 2 side tables and dressing table with mirror.",
-        "Bed with 2 side tables, dressing table with mirror, and beauty box.",
-        "Complete bedroom set with side tables, dressing table with mirror, and room chairs.",
-      ],
-      note: "All furniture pieces can be customized according to your preferred fabric, color, dimensions, and bedroom requirements.",
+      packages: ["Bed.", "Side Tables.", "Dressing Table With Mirror."],
+      note: "All furniture pieces can be customized according to your preferred fabric, color, and bedroom requirements.",
     },
   },
   {
@@ -97,12 +69,10 @@ const products = [
     ],
     description: {
       intro:
-        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, elegant gold-accented legs, and a refined cream finish, this bed brings a classic luxury-suite aesthetic to your space.",
+        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical and horizontal fluted headboard, this bed brings a classic luxury-suite aesthetic to your space.",
       highlights: [
-        "Elegant vertical fluted-panel headboard.",
+        "Elegant vertical & horizontal fluted-panel headboard.",
         "Beautifully divided upholstered headboard sections.",
-        "Premium cream upholstered finish.",
-        "Stylish gold-accented legs.",
         "Matching ribbed bedside tables available.",
         "Customizable fabric, color, and dimensions.",
       ],
@@ -112,19 +82,7 @@ const products = [
         ["Fabric Options", "Bouclé, Velvet, Takchar and Leather"],
         ["Design", "Customized fluted-panel luxury design"],
       ],
-      sizes: [
-        ["King Size", "76 × 78 inches"],
-        ["Standard Size", "72 × 78 inches"],
-        ["Queen Size", "60 × 72 inches"],
-        ["Single Size", "42 × 72 inches"],
-      ],
-      packages: [
-        "Bed only.",
-        "Bed with 2 side tables.",
-        "Bed with 2 side tables and dressing table with mirror.",
-        "Bed with 2 side tables, dressing table with mirror, and beauty box.",
-        "Complete bedroom set with side tables, dressing table with mirror, and room chairs.",
-      ],
+      packages: ["Bed.", "Side Tables.", "Dressing Table With Mirror."],
       note: "All furniture pieces can be customized according to your preferred fabric, color, dimensions, and bedroom requirements.",
     },
   },
@@ -141,7 +99,7 @@ const products = [
     ],
     description: {
       intro:
-        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, elegant gold-accented legs, and a refined cream finish, this bed brings a classic luxury-suite aesthetic to your space.",
+        "Add timeless sophistication to your bedroom with our Customized Bed Set. Designed with a beautifully Bouclé headboard, this bed brings a classic luxury-suite aesthetic to your space.",
       highlights: [
         "Elegant vertical fluted-panel headboard.",
         "Beautifully divided upholstered headboard sections.",
@@ -156,19 +114,7 @@ const products = [
         ["Fabric Options", "Bouclé, Velvet, Takchar and Leather"],
         ["Design", "Customized fluted-panel luxury design"],
       ],
-      sizes: [
-        ["King Size", "76 × 78 inches"],
-        ["Standard Size", "72 × 78 inches"],
-        ["Queen Size", "60 × 72 inches"],
-        ["Single Size", "42 × 72 inches"],
-      ],
-      packages: [
-        "Bed only.",
-        "Bed with 2 side tables.",
-        "Bed with 2 side tables and dressing table with mirror.",
-        "Bed with 2 side tables, dressing table with mirror, and beauty box.",
-        "Complete bedroom set with side tables, dressing table with mirror, and room chairs.",
-      ],
+      packages: ["Bed.", "Side Tables.", "Dressing Table With Mirror."],
       note: "All furniture pieces can be customized according to your preferred fabric, color, dimensions, and bedroom requirements.",
     },
   },
@@ -185,12 +131,10 @@ const products = [
     ],
     description: {
       intro:
-        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, elegant gold-accented legs, and a refined cream finish, this bed brings a classic luxury-suite aesthetic to your space.",
+        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, this bed brings a classic luxury-suite aesthetic to your space.",
       highlights: [
         "Elegant vertical fluted-panel headboard.",
         "Beautifully divided upholstered headboard sections.",
-        "Premium cream upholstered finish.",
-        "Stylish gold-accented legs.",
         "Matching ribbed bedside tables available.",
         "Customizable fabric, color, and dimensions.",
       ],
@@ -200,19 +144,7 @@ const products = [
         ["Fabric Options", "Bouclé, Velvet, Takchar and Leather"],
         ["Design", "Customized fluted-panel luxury design"],
       ],
-      sizes: [
-        ["King Size", "76 × 78 inches"],
-        ["Standard Size", "72 × 78 inches"],
-        ["Queen Size", "60 × 72 inches"],
-        ["Single Size", "42 × 72 inches"],
-      ],
-      packages: [
-        "Bed only.",
-        "Bed with 2 side tables.",
-        "Bed with 2 side tables and dressing table with mirror.",
-        "Bed with 2 side tables, dressing table with mirror, and beauty box.",
-        "Complete bedroom set with side tables, dressing table with mirror, and room chairs.",
-      ],
+      packages: ["Bed.", "Side Tables.", "Dressing Table With Mirror."],
       note: "All furniture pieces can be customized according to your preferred fabric, color, dimensions, and bedroom requirements.",
     },
   },
@@ -229,12 +161,10 @@ const products = [
     ],
     description: {
       intro:
-        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, elegant gold-accented legs, and a refined cream finish, this bed brings a classic luxury-suite aesthetic to your space.",
+        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, this bed brings a classic luxury-suite aesthetic to your space.",
       highlights: [
         "Elegant vertical fluted-panel headboard.",
         "Beautifully divided upholstered headboard sections.",
-        "Premium cream upholstered finish.",
-        "Stylish gold-accented legs.",
         "Matching ribbed bedside tables available.",
         "Customizable fabric, color, and dimensions.",
       ],
@@ -244,19 +174,7 @@ const products = [
         ["Fabric Options", "Bouclé, Velvet, Takchar and Leather"],
         ["Design", "Customized fluted-panel luxury design"],
       ],
-      sizes: [
-        ["King Size", "76 × 78 inches"],
-        ["Standard Size", "72 × 78 inches"],
-        ["Queen Size", "60 × 72 inches"],
-        ["Single Size", "42 × 72 inches"],
-      ],
-      packages: [
-        "Bed only.",
-        "Bed with 2 side tables.",
-        "Bed with 2 side tables and dressing table with mirror.",
-        "Bed with 2 side tables, dressing table with mirror, and beauty box.",
-        "Complete bedroom set with side tables, dressing table with mirror, and room chairs.",
-      ],
+      packages: ["Bed.", "Side Tables.", "Dressing Table With Mirror."],
       note: "All furniture pieces can be customized according to your preferred fabric, color, dimensions, and bedroom requirements.",
     },
   },
@@ -275,12 +193,10 @@ const products = [
     ],
     description: {
       intro:
-        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, elegant gold-accented legs, and a refined cream finish, this bed brings a classic luxury-suite aesthetic to your space.",
+        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, this bed brings a classic luxury-suite aesthetic to your space.",
       highlights: [
         "Elegant vertical fluted-panel headboard.",
         "Beautifully divided upholstered headboard sections.",
-        "Premium cream upholstered finish.",
-        "Stylish gold-accented legs.",
         "Matching ribbed bedside tables available.",
         "Customizable fabric, color, and dimensions.",
       ],
@@ -290,18 +206,11 @@ const products = [
         ["Fabric Options", "Bouclé, Velvet, Takchar and Leather"],
         ["Design", "Customized fluted-panel luxury design"],
       ],
-      sizes: [
-        ["King Size", "76 × 78 inches"],
-        ["Standard Size", "72 × 78 inches"],
-        ["Queen Size", "60 × 72 inches"],
-        ["Single Size", "42 × 72 inches"],
-      ],
       packages: [
-        "Bed only.",
-        "Bed with 2 side tables.",
-        "Bed with 2 side tables and dressing table with mirror.",
-        "Bed with 2 side tables, dressing table with mirror, and beauty box.",
-        "Complete bedroom set with side tables, dressing table with mirror, and room chairs.",
+        "Bed.",
+        "Side Tables.",
+        "Dressing Table With Mirror.",
+        "Seat & Almira",
       ],
       note: "All furniture pieces can be customized according to your preferred fabric, color, dimensions, and bedroom requirements.",
     },
@@ -321,7 +230,7 @@ const products = [
     ],
     description: {
       intro:
-        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, elegant gold-accented legs, and a refined cream finish, this bed brings a classic luxury-suite aesthetic to your space.",
+        "Add timeless sophistication to your bedroom with our Customized Bubble Puff Bed. Designed with a beautifully vertical & horizontal Bubble Puff Bed headboard, this bed brings a classic luxury-suite aesthetic to your space.",
       highlights: [
         "Elegant vertical fluted-panel headboard.",
         "Beautifully divided upholstered headboard sections.",
@@ -336,25 +245,13 @@ const products = [
         ["Fabric Options", "Bouclé, Velvet, Takchar and Leather"],
         ["Design", "Customized fluted-panel luxury design"],
       ],
-      sizes: [
-        ["King Size", "76 × 78 inches"],
-        ["Standard Size", "72 × 78 inches"],
-        ["Queen Size", "60 × 72 inches"],
-        ["Single Size", "42 × 72 inches"],
-      ],
-      packages: [
-        "Bed only.",
-        "Bed with 2 side tables.",
-        "Bed with 2 side tables and dressing table with mirror.",
-        "Bed with 2 side tables, dressing table with mirror, and beauty box.",
-        "Complete bedroom set with side tables, dressing table with mirror, and room chairs.",
-      ],
+      packages: ["Bed.", "Side Tables.", "Dressing Table With Mirror."],
       note: "All furniture pieces can be customized according to your preferred fabric, color, dimensions, and bedroom requirements.",
     },
   },
   {
     id: 9,
-    name: "Customized Fluted Panel Bed",
+    name: "Royal Cream Luxury Complete Bedroom Set",
     category: "Beds",
     price: 175000,
     oldPrice: null,
@@ -367,35 +264,30 @@ const products = [
     ],
     description: {
       intro:
-        "Add timeless sophistication to your bedroom with our Customized Fluted Panel Bed. Designed with a beautifully divided vertical fluted headboard, elegant gold-accented legs, and a refined cream finish, this bed brings a classic luxury-suite aesthetic to your space.",
+        "Transform your bedroom into a luxurious royal retreat with our Royal Cream Luxury Complete Bedroom Set. Featuring an elegant vertically padded headboard, premium cream finish, stylish gold accents, matching furniture, and beautifully designed seating, this complete set brings sophistication and comfort to your bedroom.",
+
       highlights: [
-        "Elegant vertical fluted-panel headboard.",
-        "Beautifully divided upholstered headboard sections.",
-        "Premium cream upholstered finish.",
-        "Stylish gold-accented legs.",
-        "Matching ribbed bedside tables available.",
+        "Elegant vertically padded luxury headboard.",
+        "Premium cream and golden finish.",
+        "Beautifully designed matching side tables.",
+        "Luxury dressing table with decorative mirror.",
+        "Matching wardrobe (Almira).",
+        "Two elegant upholstered bedroom chairs.",
         "Customizable fabric, color, and dimensions.",
       ],
+
       specifications: [
         ["Bed Frame", "Solid Kikar Wood and MDF"],
         ["Paint & Finish", "Premium Deco Paint with hardener finish"],
         ["Fabric Options", "Bouclé, Velvet, Takchar and Leather"],
-        ["Design", "Customized fluted-panel luxury design"],
+        ["Design", "Royal cream luxury bedroom furniture design"],
       ],
-      sizes: [
-        ["King Size", "76 × 78 inches"],
-        ["Standard Size", "72 × 78 inches"],
-        ["Queen Size", "60 × 72 inches"],
-        ["Single Size", "42 × 72 inches"],
-      ],
+
       packages: [
-        "Bed only.",
-        "Bed with 2 side tables.",
-        "Bed with 2 side tables and dressing table with mirror.",
-        "Bed with 2 side tables, dressing table with mirror, and beauty box.",
-        "Complete bedroom set with side tables, dressing table with mirror, and room chairs.",
+        "Complete Royal Bedroom Set — Includes 1 Bed, 2 Side Tables, 1 Dressing Table with Mirror, 1 Almira (Wardrobe), and 2 Luxury Bedroom Chairs.",
       ],
-      note: "All furniture pieces can be customized according to your preferred fabric, color, dimensions, and bedroom requirements.",
+
+      note: "The displayed price is for the complete bedroom set listed above. Furniture can be customized according to your preferred fabric, color, dimensions, and bedroom requirements.",
     },
   },
 ];
